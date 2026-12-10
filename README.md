@@ -74,15 +74,12 @@
 ---
 
 <div align="center">
-  <h3>📊 GitHub Stats & Streak</h3>
+  <h3>📊 GitHub Stats & Activity</h3>
   <p>
-    <img src="https://github-readme-stats.vercel.app/api?username=zetimisovanurperi91-ui&show_icons=true&theme=tokyonight&hide_border=false" height="165" />
     <img src="https://streak-stats.demolab.com?user=zetimisovanurperi91-ui&theme=tokyonight&hide_border=false" height="165" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=zetimisovanurperi91-ui&layout=compact&theme=tokyonight&hide_border=false" height="165" />
   </p>
   <p>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zetimisovanurperi91-ui&layout=compact&theme=tokyonight&hide_border=false" height="150" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zetimisovanurperi91-ui&theme=tokyonight" width="100%" />
   </p>
-
-  <h3>📈 Contribution Graph</h3>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zetimisovanurperi91-ui&theme=tokyo-night&hide_border=false" width="100%" />
 </div>
